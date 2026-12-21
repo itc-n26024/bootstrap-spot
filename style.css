@@ -17,7 +17,7 @@
 
 /* ヒーローの背景画像（CH07 の ★⑦ と同じ書き方） */
 .hero {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(images/cover.webp);
+  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(images/ogp.png);
   background-size: cover;
   background-position: center;
   text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
